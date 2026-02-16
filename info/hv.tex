@@ -1,0 +1,192 @@
+% !TEX TS-program = lualatex
+\documentclass[9pt,a4paper]{article}
+
+% ============ PÁGINA ============
+\usepackage{geometry}
+\geometry{left=0.7cm, right=0.7cm, top=0.7cm, bottom=0.7cm}
+
+% ============ FUENTE (LuaLaTeX) ============
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{TeX Gyre Heros}
+
+% ============ COLORES ============
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{2B5797}
+\definecolor{darktext}{HTML}{333333}
+
+% ============ ENLACES ============
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+
+% ============ COLUMNAS ============
+\usepackage{paracol}
+\setlength{\columnsep}{0.5cm}
+\columnratio{0.30,0.70}
+
+% ============ LISTAS ============
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.1em, itemsep=0pt, topsep=1pt, parsep=0pt, label=\textcolor{accent}{\textbullet}}
+
+% ============ ESPACIADO ============
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\pagestyle{empty}
+\color{darktext}
+\setlength{\emergencystretch}{3em}
+\sloppy
+
+% ============ COMANDOS ============
+\newcommand{\sidebarsection}[1]{%
+  \vspace{6pt}%
+  {\small\bfseries\textcolor{accent}{\MakeUppercase{#1}}}\\[-2pt]%
+  {\color{accent}\hrule height 1.2pt}%
+  \vspace{4pt}%
+}
+
+\newcommand{\mainsection}[1]{%
+  \vspace{6pt}%
+  {\small\bfseries\textcolor{accent}{\MakeUppercase{#1}}}\\[-2pt]%
+  {\color{accent}\hrule height 1.2pt}%
+  \vspace{4pt}%
+}
+
+\newcommand{\jobentry}[4]{%
+  {\small\textbf{#1}}\\[-2pt]%
+  {\footnotesize\textit{#2} \hfill #4}\\[1pt]%
+}
+
+\newcommand{\subblock}[1]{%
+  {\footnotesize\textit{#1:}}\\[-3pt]%
+}
+
+\newcommand{\skillgroup}[2]{%
+  {\scriptsize\textbf{#1:} #2}\\[2pt]%
+}
+
+% ============ DOCUMENTO ============
+\begin{document}
+
+% ========== ENCABEZADO ==========
+\begin{center}
+  {\large\bfseries\textcolor{accent}{KEVIN SANTIAGO GARZÓN}}\\[3pt]
+  {\footnotesize Full-Stack Developer | PHP | Laravel | React | Automatización + IA | WordPress/Moodle Plugins}\\[4pt]
+  {\scriptsize
+    Bogotá, Colombia ~|~ +57 322 479 5426 ~|~ \href{mailto:faunakevin2021@gmail.com}{faunakevin2021@gmail.com}\\[2pt]
+    \href{https://www.linkedin.com/in/kevin-santiago-garzon-fauna-b52aa9249/}{LinkedIn: kevin-santiago-garzon-fauna} ~|~
+    \href{https://github.com/ingsantiago123}{GitHub: ingsantiago123}
+  }
+\end{center}
+
+\vspace{2pt}
+{\color{accent}\hrule height 1.5pt}
+\vspace{4pt}
+
+% ========== DOS COLUMNAS ==========
+\begin{paracol}{2}
+
+% ══════════════════════════════════════════
+% COLUMNA IZQUIERDA
+% ══════════════════════════════════════════
+
+\sidebarsection{Contacto}
+{\scriptsize
+$\bullet$ \href{mailto:faunakevin2021@gmail.com}{faunakevin2021@gmail.com}\\[1pt]
+$\bullet$ +57 322 479 5426\\[1pt]
+$\bullet$ Bogotá, Colombia\\[1pt]
+$\bullet$ \href{https://www.linkedin.com/in/kevin-santiago-garzon-fauna-b52aa9249/}{LinkedIn}\\[1pt]
+$\bullet$ \href{https://github.com/ingsantiago123}{GitHub: ingsantiago123}
+}
+
+\sidebarsection{Habilidades}
+\skillgroup{Lenguajes}{PHP, JavaScript, SQL}
+\skillgroup{Backend}{Laravel, APIs REST, RBAC, MVC}
+\skillgroup{Frontend}{React, Tailwind, Mantine UI}
+\skillgroup{BD}{MySQL, Eloquent ORM}
+\skillgroup{Automatización}{n8n, OpenAI API, Webhooks}
+\skillgroup{Google}{Drive/Gmail/Sheets APIs, Apps Script}
+\skillgroup{CMS/LMS}{WordPress, Moodle (plugins PHP)}
+\skillgroup{DevOps}{Docker, Git, Linux, Redis}
+
+\sidebarsection{Educación}
+{\scriptsize
+\textbf{Ing. de Sistemas} -- CUN\\
+{\tiny Proceso de grado}\\[2pt]
+\textbf{Tec. Ing. Software} -- CUN\\
+{\tiny Graduado}\\[2pt]
+\textbf{Técnico Sistemas} -- CUN\\
+{\tiny Graduado}
+}
+
+\sidebarsection{Competencias}
+{\scriptsize
+Pensamiento analítico\\[1pt]
+Autonomía\\[1pt]
+Resolución de problemas\\[1pt]
+Comunicación técnica\\[1pt]
+Adaptabilidad
+}
+
+\sidebarsection{Proyectos}
+{\scriptsize
+\textbf{Gestor de Proyectos}\\
+{\tiny Laravel, React, Docker, Redis, Drive API}\\[2pt]
+\textbf{Lectulingo}\\
+{\tiny Laravel, PHP, MySQL, React}
+}
+
+% ══════════════════════════════════════════
+% COLUMNA DERECHA
+% ══════════════════════════════════════════
+\switchcolumn
+
+\mainsection{Resumen Profesional}
+{\scriptsize
+Desarrollador Full-Stack con 3+ años en PHP, Laravel, React y MySQL. Especializado en plataformas web (LMS, gestores, sistemas internos). Diferenciación: integración de IA (OpenAI API) y automatización con n8n, Google Workspace APIs y Apps Script. Desarrollo de plugins en WordPress/Moodle con PHP nativo.
+}
+
+\mainsection{Experiencia Profesional}
+
+\jobentry{Fundación Alberto Merani}{Asistente de Plataforma (Funciones de Desarrollador Full-Stack)}{Bogotá}{Ago 2024 -- Dic 2025}
+
+\subblock{Desarrollo (Laravel + React)}
+\begin{itemize}
+  \item Construí gestor de proyectos que centralizó gestión antes dispersa en Excel y comunicación verbal, logrando trazabilidad documental segura y seguimiento por tareas/fases/subtareas.
+  \item Implementé módulos de usuarios, roles/permisos (RBAC), historial de cambios e indicadores de rendimiento (KPIs), eliminando dispersión y reduciendo retrabajo.
+  \item Integré Google Drive API para gestión documental automatizada con permisos dinámicos por proyecto.
+\end{itemize}
+
+\subblock{Automatización + IA (n8n + OpenAI)}
+\begin{itemize}
+  \item Implementé sistema de corrección y estandarización de estilos para documentos de +150 páginas con n8n + OpenAI API, reduciendo tiempos y costos en \textasciitilde80\% (de 2-3 semanas a pocos días) y eliminando contratación externa.
+  \item Integré IA con flujos corporativos usando n8n + APIs + Apps Script, incluyendo validaciones, rutas de excepción, logs y trazabilidad completa.
+\end{itemize}
+
+\subblock{WordPress / Moodle (PHP nativo)}
+\begin{itemize}
+  \item Desarrollé sistema para creación de CECOs (centros de costo) en PHP que redujo tiempo de ejecución en \textasciitilde70\% al pasar de proceso manual a automatizado con registro en base de datos.
+  \item Administré Moodle: instalación/actualización de plugins, configuración de roles/permisos e integraciones personalizadas.
+\end{itemize}
+
+\vspace{2pt}
+
+\jobentry{Campbell Group S.A.S}{Desarrollador de Software}{Bogotá}{Jun 2023 -- Jun 2024}
+
+\subblock{Desarrollo de Plataforma LMS (Lulopy) -- PHP nativo + MySQL}
+\begin{itemize}
+  \item Construí plataforma LMS completa en PHP nativo + MySQL: arquitectura multi-módulo (usuarios, cursos, matrículas, evaluaciones, progreso, reportes).
+  \item Implementé sistema de roles y permisos multi-nivel, módulos de evaluación (quizzes, tareas) con seguimiento de avance.
+  \item Integré pasarela de pagos con WooCommerce para matrículas y activaciones en producción.
+  \item Diseñé arquitectura con enfoque en seguridad, rendimiento y mantenibilidad del código.
+\end{itemize}
+
+\subblock{Desarrollo y Mantenimiento de Sistemas}
+\begin{itemize}
+  \item Desarrollo y mantenimiento de sistemas empresariales en PHP/Laravel: implementación de módulos, correcciones y mejoras continuas.
+  \item Integración con pasarelas de pago y flujos de cobro según requerimientos de negocio.
+  \item Soporte a integraciones y resolución de incidencias en plataforma.
+\end{itemize}
+
+\end{paracol}
+
+\end{document}
