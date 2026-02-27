@@ -197,6 +197,33 @@ export const projects: Project[] = [
     category: 'automation',
     image: `${base}images/integraciones-google.png`,
   },
+  {
+    id: 'lectulingo-wordpress',
+    title: 'Lectulingo — Sitio Web Corporativo en WordPress',
+    description:
+      'Diseño y desarrollo del sitio web principal de Lectulingo en WordPress. Interfaz moderna con diseño UI/UX personalizado, optimización SEO, maquetación responsive pixel-perfect y componentes visuales avanzados con Elementor y CSS custom para una experiencia de usuario atractiva y profesional.',
+    tags: ['WordPress', 'Elementor', 'CSS', 'SEO', 'UI/UX', 'PHP'],
+    category: 'wordpress',
+    image: `${base}images/lectulingo_wordpress.PNG`,
+  },
+  {
+    id: 'umerani-wordpress',
+    title: 'Universidad Alberto Merani — Portal Institucional WordPress',
+    description:
+      'Desarrollo y personalización del portal web institucional de la Universidad Alberto Merani. Arquitectura de contenidos compleja con múltiples secciones, diseño visual corporativo avanzado, integración de formularios, galerías dinámicas y optimización de rendimiento para alto tráfico institucional.',
+    tags: ['WordPress', 'PHP', 'CSS', 'Diseño Web', 'UX', 'Responsive'],
+    category: 'wordpress',
+    image: `${base}images/umerani_wordpress.PNG`,
+  },
+  {
+    id: 'merani-proyectos',
+    title: 'Merani Proyectos — Plataforma de Proyectos WordPress',
+    description:
+      'Sección web dedicada a la gestión y exhibición de proyectos de la Fundación Alberto Merani. Desarrollo con WordPress avanzado: custom post types, taxonomías personalizadas, filtros dinámicos y diseño visual moderno que combina funcionalidad con una presentación impactante de cada proyecto.',
+    tags: ['WordPress', 'PHP', 'Custom Post Types', 'CSS', 'JavaScript', 'UI/UX'],
+    category: 'wordpress',
+    image: `${base}images/merani-proyectos.PNG`,
+  },
 ];
 
 // ═══════════════════════════════════════════
@@ -292,20 +319,20 @@ export const professionalProjects: ProfessionalProject[] = [
     color: 'from-green-600 to-green-400',
   },
   {
-    id: 'cecos-fab',
-    title: 'Sistema de CECOs',
+    id: 'wordpress-merani',
+    title: 'WordPress — Diseño, Desarrollo y Administración',
     company: 'Fundación Alberto Merani',
-    period: 'Oct 2024 — Dic 2025',
+    period: 'Ago 2024 — Dic 2025',
     type: 'wordpress',
-    shortDescription: 'Automatización para creación de centros de costo (CECOs) con registro en BD, reemplazando proceso manual.',
+    shortDescription: 'Diseño y desarrollo de sitios web institucionales en WordPress con Elementor, WooCommerce, HTML/CSS custom y administración integral de plataformas.',
     fullDescription:
-      'Desarrollo de sistema PHP que automatizó completamente la creación de centros de costo:\n\n• Integración con WordPress para gestión de contenidos\n• Registro automático en base de datos\n• Validaciones de datos y duplicados\n• Notificaciones automáticas\n• Reportes de centros creados',
+      'Responsable del ecosistema WordPress completo de la Fundación Alberto Merani y proyectos asociados:\n\n• Diseño y maquetación avanzada con Elementor Pro y HTML/CSS personalizado\n• Desarrollo del portal institucional de la Universidad Alberto Merani con arquitectura de contenidos compleja y diseño corporativo\n• Creación del sitio web de Lectulingo con UI/UX moderno, responsive y optimizado para SEO\n• Sección de Merani Proyectos con custom post types, taxonomías y filtros dinámicos\n• Integración de pasarelas de pago con WooCommerce para gestión de transacciones\n• Sistema de CECOs (Centros de Costo) en PHP que automatizó procesos manuales en un 70%\n• Administración completa: actualizaciones, seguridad, backups, optimización de rendimiento y gestión de plugins\n• Desarrollo de componentes personalizados con PHP, JavaScript y CSS avanzado',
     metrics: [
-      { label: 'Automatización', value: '70%' },
-      { label: 'Tiempo por ejecución', value: '-70%' },
-      { label: 'Errores manuales', value: '0' },
+      { label: 'Sitios desarrollados', value: '3+' },
+      { label: 'Procesos automatizados', value: '70%' },
+      { label: 'Diseño responsive', value: '100%' },
     ],
-    technologies: ['PHP', 'MySQL', 'WordPress', 'Automatización'],
+    technologies: ['WordPress', 'Elementor', 'WooCommerce', 'HTML/CSS', 'PHP', 'JavaScript', 'MySQL'],
     color: 'from-amber-600 to-amber-400',
   },
   {
@@ -324,22 +351,5 @@ export const professionalProjects: ProfessionalProject[] = [
     ],
     technologies: ['PHP', 'MySQL', 'WooCommerce', 'JavaScript', 'MVC'],
     color: 'from-indigo-600 to-indigo-400',
-  },
-  {
-    id: 'sistemas-cg',
-    title: 'Mantenimiento de Sistemas Empresariales',
-    company: 'Campbell Group',
-    period: 'Jun 2023 — Jun 2024',
-    type: 'backend',
-    shortDescription: 'Desarrollo y mantenimiento de sistemas empresariales en PHP/Laravel con integraciones y flujos de cobro.',
-    fullDescription:
-      'Responsable del desarrollo, mantenimiento y mejora continua de plataformas empresariales:\n\n• Implementación de módulos nuevos según requerimientos\n• Correcciones de bugs y optimización de rendimiento\n• Integración con pasarelas de pago\n• Configuración de flujos de cobro\n• Soporte a integraciones externas\n• Resolución de incidencias en producción\n• Mejora de arquitectura y código legacy',
-    metrics: [
-      { label: 'Proyectos', value: '50+' },
-      { label: 'Uptime', value: '99.5%' },
-      { label: 'Tiempo respuesta', value: '<4h' },
-    ],
-    technologies: ['PHP', 'Laravel', 'MySQL', 'APIs REST', 'Git'],
-    color: 'from-purple-600 to-purple-400',
   },
 ];
